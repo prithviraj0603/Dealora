@@ -1000,3 +1000,30 @@ function setupProductControls(){
 
 renderProducts();
 setupProductControls();
+
+// Dealora SEO - Product List Structured Data
+function addProductListSchema() {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Dealora - Handpicked Products and Best Deals",
+    "description": "Explore handpicked gadgets, electronics, gaming accessories and everyday essentials on Dealora.",
+    "url": "https://dealora-75op.onrender.com/",
+    "numberOfItems": PRODUCTS.length,
+    "itemListElement": PRODUCTS.map((product, index) => ({
+      "@type": "ListItem",
+      "position": index + 1,
+      "name": product.name,
+      "image": product.image
+    }))
+  };
+
+  const script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.id = 'dealora-product-schema';
+  script.textContent = JSON.stringify(schema);
+
+  document.head.appendChild(script);
+}
+
+addProductListSchema();
