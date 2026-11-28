@@ -17,7 +17,10 @@ const VIDEOS = [
   { youtubeId: "ZBgwB89zzdQ", title: "🔥 TOP 5 MOST EXPENSIVE & POWERFUL GAMING LAPTOPS IN 2026 ", featured: false, products: [] },
   { youtubeId: "1Ie5D4BVtRc", title: "🔥 7 TECH GADGETS UNDER ₹999 YOU NEED TO SEE! 🤯", featured: false, products: [] },
    { youtubeId: "JAhbgEmimCU", title: "5 COOL Gadgets You NEED in 2026! 🤯🔥", featured: false, products: [] },
-   { youtubeId: "AeFYJ_vvU0g", title: "5 BEAUTY PRODUCTS YOUR SKIN NEEDS Korean JapaneseSkincare", featured: false, products: [] }
+   { youtubeId: "AeFYJ_vvU0g", title: "5 BEAUTY PRODUCTS YOUR SKIN NEEDS Korean JapaneseSkincare", featured: false, products: [] },
+   { youtubeId: "4H9QvDB_bxE", title: "TOP 3 MECHANICAL GAMING KEYBOARDS YOU SHOULD CHECK OUT", featured: false, products: [] },
+   { youtubeId: "2TNjVPlgNco", title: "TOP 4 GAMING MONITORS | BLACK FRIDAY SALE 2026 ", featured: false, products: [] },
+   { youtubeId: "X95GFyG9Qlo", title: "BLACK FRIDAY SALE 2026 IS HERE🔥", featured: false, products: [] }
 
 ];
 
